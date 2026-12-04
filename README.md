@@ -3,10 +3,10 @@
 <img align="right" height="140" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmkwdG83YzczbGEzNWxjdWlibTd1MHJwc3g5cGM2a3F1MXBicHF1MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif" />
 
 <p align="left">
-  🔭 Working with C# and Angular, building awesome scalable systems<br>
-  🌱 I’m currently learning more about System design, AI tools and Golang<br>
+  🔭 Golang software engineer<br>
+  🌱 I’m currently learning more about System design, AI ,Golang and C++<br>
   🧑‍🎓 Computer science student<br>
-  📖 Almost 2 years of experience in Full Stack development
+  📖 3 years of experience in software development
 </p>
 
 <br clear="both">
